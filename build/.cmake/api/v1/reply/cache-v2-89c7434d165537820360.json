@@ -55,7 +55,11 @@
 				}
 			],
 			"type" : "INTERNAL",
+<<<<<<<< HEAD:build/.cmake/api/v1/reply/cache-v2-89c7434d165537820360.json
 			"value" : "/home/ypc/Projects/LDPC/build"
+========
+			"value" : "c:/Users/yfyttx/Projects/LDPC/build"
+>>>>>>>> 419fca414fa39107155d07fca2783f5e97e8f38b:build/.cmake/api/v1/reply/cache-v2-962b36b1e8c95c8e8a60.json
 		},
 		{
 			"name" : "CMAKE_CACHE_MAJOR_VERSION",
@@ -155,11 +159,15 @@
 				},
 				{
 					"name" : "HELPSTRING",
-					"value" : "CXX compiler"
+					"value" : "No help, variable specified on the command line."
 				}
 			],
 			"type" : "FILEPATH",
+<<<<<<<< HEAD:build/.cmake/api/v1/reply/cache-v2-89c7434d165537820360.json
 			"value" : "/usr/bin/c++"
+========
+			"value" : "C:/msys64/mingw64/bin/g++.exe"
+>>>>>>>> 419fca414fa39107155d07fca2783f5e97e8f38b:build/.cmake/api/v1/reply/cache-v2-962b36b1e8c95c8e8a60.json
 		},
 		{
 			"name" : "CMAKE_CXX_COMPILER_AR",
@@ -274,6 +282,37 @@
 			"value" : "-O2 -g -DNDEBUG"
 		},
 		{
+<<<<<<<< HEAD:build/.cmake/api/v1/reply/cache-v2-89c7434d165537820360.json
+========
+			"name" : "CMAKE_CXX_STANDARD_LIBRARIES",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "Libraries linked by default with all C++ applications."
+				}
+			],
+			"type" : "STRING",
+			"value" : "-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32"
+		},
+		{
+			"name" : "CMAKE_C_COMPILER",
+			"properties" : 
+			[
+				{
+					"name" : "HELPSTRING",
+					"value" : "No help, variable specified on the command line."
+				}
+			],
+			"type" : "FILEPATH",
+			"value" : "C:/msys64/mingw64/bin/gcc.exe"
+		},
+		{
+>>>>>>>> 419fca414fa39107155d07fca2783f5e97e8f38b:build/.cmake/api/v1/reply/cache-v2-962b36b1e8c95c8e8a60.json
 			"name" : "CMAKE_DLLTOOL",
 			"properties" : 
 			[
@@ -398,6 +437,25 @@
 			"value" : ""
 		},
 		{
+<<<<<<<< HEAD:build/.cmake/api/v1/reply/cache-v2-89c7434d165537820360.json
+========
+			"name" : "CMAKE_EXPORT_COMPILE_COMMANDS",
+			"properties" : 
+			[
+				{
+					"name" : "ADVANCED",
+					"value" : "1"
+				},
+				{
+					"name" : "HELPSTRING",
+					"value" : "No help, variable specified on the command line."
+				}
+			],
+			"type" : "BOOL",
+			"value" : "TRUE"
+		},
+		{
+>>>>>>>> 419fca414fa39107155d07fca2783f5e97e8f38b:build/.cmake/api/v1/reply/cache-v2-962b36b1e8c95c8e8a60.json
 			"name" : "CMAKE_EXTRA_GENERATOR",
 			"properties" : 
 			[
@@ -419,7 +477,11 @@
 				}
 			],
 			"type" : "STATIC",
+<<<<<<<< HEAD:build/.cmake/api/v1/reply/cache-v2-89c7434d165537820360.json
 			"value" : "/home/ypc/Projects/LDPC/build/CMakeFiles/pkgRedirects"
+========
+			"value" : "C:/Users/yfyttx/Projects/LDPC/build/CMakeFiles/pkgRedirects"
+>>>>>>>> 419fca414fa39107155d07fca2783f5e97e8f38b:build/.cmake/api/v1/reply/cache-v2-962b36b1e8c95c8e8a60.json
 		},
 		{
 			"name" : "CMAKE_GENERATOR",
@@ -479,7 +541,11 @@
 				}
 			],
 			"type" : "INTERNAL",
+<<<<<<<< HEAD:build/.cmake/api/v1/reply/cache-v2-89c7434d165537820360.json
 			"value" : "/home/ypc/Projects/LDPC"
+========
+			"value" : "C:/Users/yfyttx/Projects/LDPC"
+>>>>>>>> 419fca414fa39107155d07fca2783f5e97e8f38b:build/.cmake/api/v1/reply/cache-v2-962b36b1e8c95c8e8a60.json
 		},
 		{
 			"name" : "CMAKE_INSTALL_PREFIX",
@@ -1031,7 +1097,11 @@
 				}
 			],
 			"type" : "STATIC",
+<<<<<<<< HEAD:build/.cmake/api/v1/reply/cache-v2-89c7434d165537820360.json
 			"value" : "/home/ypc/Projects/LDPC/build"
+========
+			"value" : "C:/Users/yfyttx/Projects/LDPC/build"
+>>>>>>>> 419fca414fa39107155d07fca2783f5e97e8f38b:build/.cmake/api/v1/reply/cache-v2-962b36b1e8c95c8e8a60.json
 		},
 		{
 			"name" : "LDPC_Project_IS_TOP_LEVEL",
@@ -1055,6 +1125,7 @@
 				}
 			],
 			"type" : "STATIC",
+<<<<<<<< HEAD:build/.cmake/api/v1/reply/cache-v2-89c7434d165537820360.json
 			"value" : "/home/ypc/Projects/LDPC"
 		},
 		{
@@ -1068,6 +1139,9 @@
 			],
 			"type" : "INTERNAL",
 			"value" : "TRUE"
+========
+			"value" : "C:/Users/yfyttx/Projects/LDPC"
+>>>>>>>> 419fca414fa39107155d07fca2783f5e97e8f38b:build/.cmake/api/v1/reply/cache-v2-962b36b1e8c95c8e8a60.json
 		}
 	],
 	"kind" : "cache",
