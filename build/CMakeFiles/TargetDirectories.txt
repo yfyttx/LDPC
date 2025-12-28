@@ -1,10 +1,4 @@
-<<<<<<< HEAD
 /home/ypc/Projects/LDPC/build/CMakeFiles/ldpc_gen.dir
 /home/ypc/Projects/LDPC/build/CMakeFiles/ldpc_sim.dir
 /home/ypc/Projects/LDPC/build/CMakeFiles/edit_cache.dir
 /home/ypc/Projects/LDPC/build/CMakeFiles/rebuild_cache.dir
-=======
-C:/Users/yfyttx/Projects/LDPC/build/CMakeFiles/ldpc_constructor.dir
-C:/Users/yfyttx/Projects/LDPC/build/CMakeFiles/edit_cache.dir
-C:/Users/yfyttx/Projects/LDPC/build/CMakeFiles/rebuild_cache.dir
->>>>>>> 419fca414fa39107155d07fca2783f5e97e8f38b

@@ -1,8 +1,4 @@
-<<<<<<< HEAD:build/CMakeFiles/3.28.3/CMakeCXXCompiler.cmake
 set(CMAKE_CXX_COMPILER "/usr/bin/c++")
-=======
-set(CMAKE_CXX_COMPILER "C:/msys64/mingw64/bin/g++.exe")
->>>>>>> 419fca414fa39107155d07fca2783f5e97e8f38b:build/CMakeFiles/4.1.1/CMakeCXXCompiler.cmake
 set(CMAKE_CXX_COMPILER_ARG1 "")
 set(CMAKE_CXX_COMPILER_ID "GNU")
 set(CMAKE_CXX_COMPILER_VERSION "13.3.0")

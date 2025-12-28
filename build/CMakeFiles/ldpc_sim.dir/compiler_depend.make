@@ -4742,8 +4742,12 @@ CMakeFiles/ldpc_sim.dir/src/ldpc_codes/nonbinary_codes.cpp.o: /home/ypc/Projects
   /usr/lib/gcc/x86_64-linux-gnu/13/include/xmmintrin.h
 
 CMakeFiles/ldpc_sim.dir/src/main.cpp.o: /home/ypc/Projects/LDPC/src/main.cpp \
+  /home/ypc/Projects/LDPC/include/BSC_Channel.h \
   /home/ypc/Projects/LDPC/include/Bipartite_Graph.h \
+  /home/ypc/Projects/LDPC/include/Channel.h \
+  /home/ypc/Projects/LDPC/include/Check_Node.h \
   /home/ypc/Projects/LDPC/include/Definitions.h \
+  /home/ypc/Projects/LDPC/include/Edge.h \
   /home/ypc/Projects/LDPC/include/Encoding.h \
   /home/ypc/Projects/LDPC/include/Functions.h \
   /home/ypc/Projects/LDPC/include/GFq.h \
@@ -5050,6 +5054,7 @@ CMakeFiles/ldpc_sim.dir/src/utils/matrix_utils.cpp.o: /home/ypc/Projects/LDPC/sr
   /usr/include/c++/13/bits/basic_string.tcc \
   /usr/include/c++/13/bits/char_traits.h \
   /usr/include/c++/13/bits/charconv.h \
+  /usr/include/c++/13/bits/codecvt.h \
   /usr/include/c++/13/bits/concept_check.h \
   /usr/include/c++/13/bits/cpp_type_traits.h \
   /usr/include/c++/13/bits/cxxabi_forced.h \
@@ -5059,6 +5064,7 @@ CMakeFiles/ldpc_sim.dir/src/utils/matrix_utils.cpp.o: /home/ypc/Projects/LDPC/sr
   /usr/include/c++/13/bits/exception.h \
   /usr/include/c++/13/bits/exception_defines.h \
   /usr/include/c++/13/bits/exception_ptr.h \
+  /usr/include/c++/13/bits/fstream.tcc \
   /usr/include/c++/13/bits/functexcept.h \
   /usr/include/c++/13/bits/functional_hash.h \
   /usr/include/c++/13/bits/hash_bytes.h \
@@ -5138,6 +5144,7 @@ CMakeFiles/ldpc_sim.dir/src/utils/matrix_utils.cpp.o: /home/ypc/Projects/LDPC/sr
   /usr/include/c++/13/ext/numeric_traits.h \
   /usr/include/c++/13/ext/string_conversions.h \
   /usr/include/c++/13/ext/type_traits.h \
+  /usr/include/c++/13/fstream \
   /usr/include/c++/13/functional \
   /usr/include/c++/13/initializer_list \
   /usr/include/c++/13/ios \
@@ -5461,8 +5468,10 @@ CMakeFiles/ldpc_sim.dir/src/utils/matrix_utils.cpp.o: /home/ypc/Projects/LDPC/sr
   /usr/include/x86_64-linux-gnu/bits/wordsize.h \
   /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/basic_file.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++allocator.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/13/bits/c++io.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/c++locale.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h \
   /usr/include/x86_64-linux-gnu/c++/13/bits/ctype_base.h \

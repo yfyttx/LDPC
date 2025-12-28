@@ -9,7 +9,7 @@
 #define BSC_CHANNEL_H_
 
 #include "Channel.h"
-class LDPC_Code; //defined in LDPC.h, but header is not needed so we use forward declerations
+class LDPC_Code; // defined in LDPC.h, but header is not needed so we use forward declerations
 
 /****************************************************************************
  *
@@ -21,32 +21,39 @@ class LDPC_Code; //defined in LDPC.h, but header is not needed so we use forward
  * BSC Channel, which is a child of Channel.
  * It is only useful for binary channels
  */
-class BSC_Channel: public channel {
-private:
-	double channel_p;			///< Bit flip probability for BSC
-	double source_p;				///< Input source // Not Used!
-	double InterferenceProb; ///< Dirty paper, I guess this value is unused here
+class BSC_Channel : public channel {
+  private:
+    double channel_p;        ///< Bit flip probability for BSC
+    double source_p;         ///< Input source // Not Used!
+    double InterferenceProb; ///< Dirty paper, I guess this value is unused here
 
-public:
-	// General functions ------------------------------------------
+  public:
+    // General functions ------------------------------------------
 
-	BSC_Channel() :	channel_p(0), source_p(0.5), InterferenceProb(0.5) { }
-	void SetChannel_p(double p_channel_p) {	channel_p = p_channel_p;}
+    BSC_Channel() : channel_p(0), source_p(0.5), InterferenceProb(0.5) {
+    }
+    void SetChannel_p(double p_channel_p) {
+        channel_p = p_channel_p;
+    }
 
-	int Flip(double prob) {	return (my_rand() < prob);}
+    // 需确保包含 <cstdlib>，如果没包含就在文件头加上 #include <cstdlib>
+    int Flip(double prob) {
+        return ((double)rand() / RAND_MAX < prob);
+    }
 
-	const char *GetChannelName() {	return "BSC_Channel";}
-	virtual void PrintChannelData(LDPC_Code &Code);
-	virtual void ProcessMapping(LDPC_Code &Code);
+    const char *GetChannelName() {
+        return "BSC_Channel";
+    }
+    virtual void PrintChannelData(LDPC_Code &Code);
+    virtual void ProcessMapping(LDPC_Code &Code);
 
-	// Channel coding functions -----------------------------------
-	virtual double SimulateOutput(double ChannelInput);
-	virtual double CalcProbForInput(double ChannelOutput, double ChannelInput);
+    // Channel coding functions -----------------------------------
+    virtual double SimulateOutput(double ChannelInput);
+    virtual double CalcProbForInput(double ChannelOutput, double ChannelInput);
 
-	// Statistical functions -------------------------------------
-	virtual double CapacityInBits();
-	virtual double CalcProbForOutput(double ChannelOutput);
+    // Statistical functions -------------------------------------
+    virtual double CapacityInBits();
+    virtual double CalcProbForOutput(double ChannelOutput);
 };
-
 
 #endif /* BSC_CHANNEL_H_ */
