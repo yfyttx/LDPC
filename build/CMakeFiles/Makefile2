@@ -83,12 +83,12 @@ clean: CMakeFiles/ldpc_sim.dir/clean
 CMakeFiles/ldpc_gen.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_gen.dir/build.make CMakeFiles/ldpc_gen.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_gen.dir/build.make CMakeFiles/ldpc_gen.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23 "Built target ldpc_gen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21 "Built target ldpc_gen"
 .PHONY : CMakeFiles/ldpc_gen.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/ldpc_gen.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ypc/Projects/LDPC/build/CMakeFiles 23
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ypc/Projects/LDPC/build/CMakeFiles 21
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/ldpc_gen.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/ypc/Projects/LDPC/build/CMakeFiles 0
 .PHONY : CMakeFiles/ldpc_gen.dir/rule
@@ -109,12 +109,12 @@ CMakeFiles/ldpc_gen.dir/clean:
 CMakeFiles/ldpc_sim.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_sim.dir/build.make CMakeFiles/ldpc_sim.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_sim.dir/build.make CMakeFiles/ldpc_sim.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46 "Built target ldpc_sim"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42 "Built target ldpc_sim"
 .PHONY : CMakeFiles/ldpc_sim.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/ldpc_sim.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/ypc/Projects/LDPC/build/CMakeFiles 23
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ypc/Projects/LDPC/build/CMakeFiles 21
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/ldpc_sim.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/ypc/Projects/LDPC/build/CMakeFiles 0
 .PHONY : CMakeFiles/ldpc_sim.dir/rule

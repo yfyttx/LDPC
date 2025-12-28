@@ -265,24 +265,10 @@ CMakeFiles/ldpc_gen.dir/src/Node.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ldpc_gen.dir/src/Node.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ypc/Projects/LDPC/src/Node.cpp -o CMakeFiles/ldpc_gen.dir/src/Node.cpp.s
 
-CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.o: CMakeFiles/ldpc_gen.dir/flags.make
-CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.o: /home/ypc/Projects/LDPC/src/PNC_Channel.cpp
-CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.o: CMakeFiles/ldpc_gen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.o -MF CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.o.d -o CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.o -c /home/ypc/Projects/LDPC/src/PNC_Channel.cpp
-
-CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ypc/Projects/LDPC/src/PNC_Channel.cpp > CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.i
-
-CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ypc/Projects/LDPC/src/PNC_Channel.cpp -o CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.s
-
 CMakeFiles/ldpc_gen.dir/src/Report.cpp.o: CMakeFiles/ldpc_gen.dir/flags.make
 CMakeFiles/ldpc_gen.dir/src/Report.cpp.o: /home/ypc/Projects/LDPC/src/Report.cpp
 CMakeFiles/ldpc_gen.dir/src/Report.cpp.o: CMakeFiles/ldpc_gen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/ldpc_gen.dir/src/Report.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/ldpc_gen.dir/src/Report.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ldpc_gen.dir/src/Report.cpp.o -MF CMakeFiles/ldpc_gen.dir/src/Report.cpp.o.d -o CMakeFiles/ldpc_gen.dir/src/Report.cpp.o -c /home/ypc/Projects/LDPC/src/Report.cpp
 
 CMakeFiles/ldpc_gen.dir/src/Report.cpp.i: cmake_force
@@ -296,7 +282,7 @@ CMakeFiles/ldpc_gen.dir/src/Report.cpp.s: cmake_force
 CMakeFiles/ldpc_gen.dir/src/Variable_Node.cpp.o: CMakeFiles/ldpc_gen.dir/flags.make
 CMakeFiles/ldpc_gen.dir/src/Variable_Node.cpp.o: /home/ypc/Projects/LDPC/src/Variable_Node.cpp
 CMakeFiles/ldpc_gen.dir/src/Variable_Node.cpp.o: CMakeFiles/ldpc_gen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/ldpc_gen.dir/src/Variable_Node.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/ldpc_gen.dir/src/Variable_Node.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ldpc_gen.dir/src/Variable_Node.cpp.o -MF CMakeFiles/ldpc_gen.dir/src/Variable_Node.cpp.o.d -o CMakeFiles/ldpc_gen.dir/src/Variable_Node.cpp.o -c /home/ypc/Projects/LDPC/src/Variable_Node.cpp
 
 CMakeFiles/ldpc_gen.dir/src/Variable_Node.cpp.i: cmake_force
@@ -310,7 +296,7 @@ CMakeFiles/ldpc_gen.dir/src/Variable_Node.cpp.s: cmake_force
 CMakeFiles/ldpc_gen.dir/src/gf2p/gf2p.cpp.o: CMakeFiles/ldpc_gen.dir/flags.make
 CMakeFiles/ldpc_gen.dir/src/gf2p/gf2p.cpp.o: /home/ypc/Projects/LDPC/src/gf2p/gf2p.cpp
 CMakeFiles/ldpc_gen.dir/src/gf2p/gf2p.cpp.o: CMakeFiles/ldpc_gen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/ldpc_gen.dir/src/gf2p/gf2p.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/ldpc_gen.dir/src/gf2p/gf2p.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ldpc_gen.dir/src/gf2p/gf2p.cpp.o -MF CMakeFiles/ldpc_gen.dir/src/gf2p/gf2p.cpp.o.d -o CMakeFiles/ldpc_gen.dir/src/gf2p/gf2p.cpp.o -c /home/ypc/Projects/LDPC/src/gf2p/gf2p.cpp
 
 CMakeFiles/ldpc_gen.dir/src/gf2p/gf2p.cpp.i: cmake_force
@@ -324,7 +310,7 @@ CMakeFiles/ldpc_gen.dir/src/gf2p/gf2p.cpp.s: cmake_force
 CMakeFiles/ldpc_gen.dir/src/ldpc_codes/binary_codes.cpp.o: CMakeFiles/ldpc_gen.dir/flags.make
 CMakeFiles/ldpc_gen.dir/src/ldpc_codes/binary_codes.cpp.o: /home/ypc/Projects/LDPC/src/ldpc_codes/binary_codes.cpp
 CMakeFiles/ldpc_gen.dir/src/ldpc_codes/binary_codes.cpp.o: CMakeFiles/ldpc_gen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/ldpc_gen.dir/src/ldpc_codes/binary_codes.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/ldpc_gen.dir/src/ldpc_codes/binary_codes.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ldpc_gen.dir/src/ldpc_codes/binary_codes.cpp.o -MF CMakeFiles/ldpc_gen.dir/src/ldpc_codes/binary_codes.cpp.o.d -o CMakeFiles/ldpc_gen.dir/src/ldpc_codes/binary_codes.cpp.o -c /home/ypc/Projects/LDPC/src/ldpc_codes/binary_codes.cpp
 
 CMakeFiles/ldpc_gen.dir/src/ldpc_codes/binary_codes.cpp.i: cmake_force
@@ -338,7 +324,7 @@ CMakeFiles/ldpc_gen.dir/src/ldpc_codes/binary_codes.cpp.s: cmake_force
 CMakeFiles/ldpc_gen.dir/src/ldpc_codes/nonbinary_codes.cpp.o: CMakeFiles/ldpc_gen.dir/flags.make
 CMakeFiles/ldpc_gen.dir/src/ldpc_codes/nonbinary_codes.cpp.o: /home/ypc/Projects/LDPC/src/ldpc_codes/nonbinary_codes.cpp
 CMakeFiles/ldpc_gen.dir/src/ldpc_codes/nonbinary_codes.cpp.o: CMakeFiles/ldpc_gen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/ldpc_gen.dir/src/ldpc_codes/nonbinary_codes.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/ldpc_gen.dir/src/ldpc_codes/nonbinary_codes.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ldpc_gen.dir/src/ldpc_codes/nonbinary_codes.cpp.o -MF CMakeFiles/ldpc_gen.dir/src/ldpc_codes/nonbinary_codes.cpp.o.d -o CMakeFiles/ldpc_gen.dir/src/ldpc_codes/nonbinary_codes.cpp.o -c /home/ypc/Projects/LDPC/src/ldpc_codes/nonbinary_codes.cpp
 
 CMakeFiles/ldpc_gen.dir/src/ldpc_codes/nonbinary_codes.cpp.i: cmake_force
@@ -349,24 +335,10 @@ CMakeFiles/ldpc_gen.dir/src/ldpc_codes/nonbinary_codes.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ldpc_gen.dir/src/ldpc_codes/nonbinary_codes.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ypc/Projects/LDPC/src/ldpc_codes/nonbinary_codes.cpp -o CMakeFiles/ldpc_gen.dir/src/ldpc_codes/nonbinary_codes.cpp.s
 
-CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.o: CMakeFiles/ldpc_gen.dir/flags.make
-CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.o: /home/ypc/Projects/LDPC/src/main_simulation.cpp
-CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.o: CMakeFiles/ldpc_gen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.o -MF CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.o.d -o CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.o -c /home/ypc/Projects/LDPC/src/main_simulation.cpp
-
-CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/ypc/Projects/LDPC/src/main_simulation.cpp > CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.i
-
-CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/ypc/Projects/LDPC/src/main_simulation.cpp -o CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.s
-
 CMakeFiles/ldpc_gen.dir/src/utils/matrix_utils.cpp.o: CMakeFiles/ldpc_gen.dir/flags.make
 CMakeFiles/ldpc_gen.dir/src/utils/matrix_utils.cpp.o: /home/ypc/Projects/LDPC/src/utils/matrix_utils.cpp
 CMakeFiles/ldpc_gen.dir/src/utils/matrix_utils.cpp.o: CMakeFiles/ldpc_gen.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/ldpc_gen.dir/src/utils/matrix_utils.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/ldpc_gen.dir/src/utils/matrix_utils.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ldpc_gen.dir/src/utils/matrix_utils.cpp.o -MF CMakeFiles/ldpc_gen.dir/src/utils/matrix_utils.cpp.o.d -o CMakeFiles/ldpc_gen.dir/src/utils/matrix_utils.cpp.o -c /home/ypc/Projects/LDPC/src/utils/matrix_utils.cpp
 
 CMakeFiles/ldpc_gen.dir/src/utils/matrix_utils.cpp.i: cmake_force
@@ -393,13 +365,11 @@ ldpc_gen_OBJECTS = \
 "CMakeFiles/ldpc_gen.dir/src/Message.cpp.o" \
 "CMakeFiles/ldpc_gen.dir/src/NB_Channel.cpp.o" \
 "CMakeFiles/ldpc_gen.dir/src/Node.cpp.o" \
-"CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.o" \
 "CMakeFiles/ldpc_gen.dir/src/Report.cpp.o" \
 "CMakeFiles/ldpc_gen.dir/src/Variable_Node.cpp.o" \
 "CMakeFiles/ldpc_gen.dir/src/gf2p/gf2p.cpp.o" \
 "CMakeFiles/ldpc_gen.dir/src/ldpc_codes/binary_codes.cpp.o" \
 "CMakeFiles/ldpc_gen.dir/src/ldpc_codes/nonbinary_codes.cpp.o" \
-"CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.o" \
 "CMakeFiles/ldpc_gen.dir/src/utils/matrix_utils.cpp.o"
 
 # External object files for target ldpc_gen
@@ -419,17 +389,16 @@ ldpc_gen: CMakeFiles/ldpc_gen.dir/src/Matrix.cpp.o
 ldpc_gen: CMakeFiles/ldpc_gen.dir/src/Message.cpp.o
 ldpc_gen: CMakeFiles/ldpc_gen.dir/src/NB_Channel.cpp.o
 ldpc_gen: CMakeFiles/ldpc_gen.dir/src/Node.cpp.o
-ldpc_gen: CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.o
 ldpc_gen: CMakeFiles/ldpc_gen.dir/src/Report.cpp.o
 ldpc_gen: CMakeFiles/ldpc_gen.dir/src/Variable_Node.cpp.o
 ldpc_gen: CMakeFiles/ldpc_gen.dir/src/gf2p/gf2p.cpp.o
 ldpc_gen: CMakeFiles/ldpc_gen.dir/src/ldpc_codes/binary_codes.cpp.o
 ldpc_gen: CMakeFiles/ldpc_gen.dir/src/ldpc_codes/nonbinary_codes.cpp.o
-ldpc_gen: CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.o
 ldpc_gen: CMakeFiles/ldpc_gen.dir/src/utils/matrix_utils.cpp.o
 ldpc_gen: CMakeFiles/ldpc_gen.dir/build.make
+ldpc_gen: /usr/lib/x86_64-linux-gnu/libfftw3.so
 ldpc_gen: CMakeFiles/ldpc_gen.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Linking CXX executable ldpc_gen"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ypc/Projects/LDPC/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Linking CXX executable ldpc_gen"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/ldpc_gen.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

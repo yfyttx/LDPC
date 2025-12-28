@@ -1,6 +1,7 @@
 CMakeFiles/ldpc_gen.dir/src/Variable_Node.cpp.o: \
  /home/ypc/Projects/LDPC/src/Variable_Node.cpp /usr/include/stdc-predef.h \
- /home/ypc/Projects/LDPC/include/Message.h \
+ /home/ypc/Projects/LDPC/include/Variable_Node.h \
+ /home/ypc/Projects/LDPC/include/Mapping.h \
  /home/ypc/Projects/LDPC/include/GFq.h \
  /home/ypc/Projects/LDPC/include/Functions.h \
  /home/ypc/Projects/LDPC/include/Definitions.h \
@@ -181,12 +182,9 @@ CMakeFiles/ldpc_gen.dir/src/Variable_Node.cpp.o: \
  /usr/include/c++/13/tr1/poly_hermite.tcc \
  /usr/include/c++/13/tr1/poly_laguerre.tcc \
  /usr/include/c++/13/tr1/riemann_zeta.tcc \
- /home/ypc/Projects/LDPC/include/Channel.h \
- /home/ypc/Projects/LDPC/include/PNC_Channel.h \
- /home/ypc/Projects/LDPC/include/Channel.h \
- /home/ypc/Projects/LDPC/include/Edge.h \
  /home/ypc/Projects/LDPC/include/Message.h \
- /home/ypc/Projects/LDPC/include/Check_Node.h \
  /home/ypc/Projects/LDPC/include/Node.h \
- /home/ypc/Projects/LDPC/include/Variable_Node.h \
- /home/ypc/Projects/LDPC/include/Mapping.h
+ /home/ypc/Projects/LDPC/include/Channel.h \
+ /home/ypc/Projects/LDPC/include/Check_Node.h \
+ /home/ypc/Projects/LDPC/include/Edge.h \
+ /home/ypc/Projects/LDPC/include/Message.h

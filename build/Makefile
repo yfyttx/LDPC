@@ -493,33 +493,6 @@ src/Node.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_sim.dir/build.make CMakeFiles/ldpc_sim.dir/src/Node.cpp.s
 .PHONY : src/Node.cpp.s
 
-src/PNC_Channel.o: src/PNC_Channel.cpp.o
-.PHONY : src/PNC_Channel.o
-
-# target to build an object file
-src/PNC_Channel.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_gen.dir/build.make CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_sim.dir/build.make CMakeFiles/ldpc_sim.dir/src/PNC_Channel.cpp.o
-.PHONY : src/PNC_Channel.cpp.o
-
-src/PNC_Channel.i: src/PNC_Channel.cpp.i
-.PHONY : src/PNC_Channel.i
-
-# target to preprocess a source file
-src/PNC_Channel.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_gen.dir/build.make CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_sim.dir/build.make CMakeFiles/ldpc_sim.dir/src/PNC_Channel.cpp.i
-.PHONY : src/PNC_Channel.cpp.i
-
-src/PNC_Channel.s: src/PNC_Channel.cpp.s
-.PHONY : src/PNC_Channel.s
-
-# target to generate assembly for a file
-src/PNC_Channel.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_gen.dir/build.make CMakeFiles/ldpc_gen.dir/src/PNC_Channel.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_sim.dir/build.make CMakeFiles/ldpc_sim.dir/src/PNC_Channel.cpp.s
-.PHONY : src/PNC_Channel.cpp.s
-
 src/Report.o: src/Report.cpp.o
 .PHONY : src/Report.o
 
@@ -703,33 +676,6 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_sim.dir/build.make CMakeFiles/ldpc_sim.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
-src/main_simulation.o: src/main_simulation.cpp.o
-.PHONY : src/main_simulation.o
-
-# target to build an object file
-src/main_simulation.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_gen.dir/build.make CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_sim.dir/build.make CMakeFiles/ldpc_sim.dir/src/main_simulation.cpp.o
-.PHONY : src/main_simulation.cpp.o
-
-src/main_simulation.i: src/main_simulation.cpp.i
-.PHONY : src/main_simulation.i
-
-# target to preprocess a source file
-src/main_simulation.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_gen.dir/build.make CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_sim.dir/build.make CMakeFiles/ldpc_sim.dir/src/main_simulation.cpp.i
-.PHONY : src/main_simulation.cpp.i
-
-src/main_simulation.s: src/main_simulation.cpp.s
-.PHONY : src/main_simulation.s
-
-# target to generate assembly for a file
-src/main_simulation.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_gen.dir/build.make CMakeFiles/ldpc_gen.dir/src/main_simulation.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/ldpc_sim.dir/build.make CMakeFiles/ldpc_sim.dir/src/main_simulation.cpp.s
-.PHONY : src/main_simulation.cpp.s
-
 src/utils/matrix_utils.o: src/utils/matrix_utils.cpp.o
 .PHONY : src/utils/matrix_utils.o
 
@@ -806,9 +752,6 @@ help:
 	@echo "... src/Node.o"
 	@echo "... src/Node.i"
 	@echo "... src/Node.s"
-	@echo "... src/PNC_Channel.o"
-	@echo "... src/PNC_Channel.i"
-	@echo "... src/PNC_Channel.s"
 	@echo "... src/Report.o"
 	@echo "... src/Report.i"
 	@echo "... src/Report.s"
@@ -830,9 +773,6 @@ help:
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
-	@echo "... src/main_simulation.o"
-	@echo "... src/main_simulation.i"
-	@echo "... src/main_simulation.s"
 	@echo "... src/utils/matrix_utils.o"
 	@echo "... src/utils/matrix_utils.i"
 	@echo "... src/utils/matrix_utils.s"

@@ -21,14 +21,12 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/ypc/Projects/LDPC/src/Message.cpp" "CMakeFiles/ldpc_sim.dir/src/Message.cpp.o" "gcc" "CMakeFiles/ldpc_sim.dir/src/Message.cpp.o.d"
   "/home/ypc/Projects/LDPC/src/NB_Channel.cpp" "CMakeFiles/ldpc_sim.dir/src/NB_Channel.cpp.o" "gcc" "CMakeFiles/ldpc_sim.dir/src/NB_Channel.cpp.o.d"
   "/home/ypc/Projects/LDPC/src/Node.cpp" "CMakeFiles/ldpc_sim.dir/src/Node.cpp.o" "gcc" "CMakeFiles/ldpc_sim.dir/src/Node.cpp.o.d"
-  "/home/ypc/Projects/LDPC/src/PNC_Channel.cpp" "CMakeFiles/ldpc_sim.dir/src/PNC_Channel.cpp.o" "gcc" "CMakeFiles/ldpc_sim.dir/src/PNC_Channel.cpp.o.d"
   "/home/ypc/Projects/LDPC/src/Report.cpp" "CMakeFiles/ldpc_sim.dir/src/Report.cpp.o" "gcc" "CMakeFiles/ldpc_sim.dir/src/Report.cpp.o.d"
   "/home/ypc/Projects/LDPC/src/Variable_Node.cpp" "CMakeFiles/ldpc_sim.dir/src/Variable_Node.cpp.o" "gcc" "CMakeFiles/ldpc_sim.dir/src/Variable_Node.cpp.o.d"
   "/home/ypc/Projects/LDPC/src/gf2p/gf2p.cpp" "CMakeFiles/ldpc_sim.dir/src/gf2p/gf2p.cpp.o" "gcc" "CMakeFiles/ldpc_sim.dir/src/gf2p/gf2p.cpp.o.d"
   "/home/ypc/Projects/LDPC/src/ldpc_codes/binary_codes.cpp" "CMakeFiles/ldpc_sim.dir/src/ldpc_codes/binary_codes.cpp.o" "gcc" "CMakeFiles/ldpc_sim.dir/src/ldpc_codes/binary_codes.cpp.o.d"
   "/home/ypc/Projects/LDPC/src/ldpc_codes/nonbinary_codes.cpp" "CMakeFiles/ldpc_sim.dir/src/ldpc_codes/nonbinary_codes.cpp.o" "gcc" "CMakeFiles/ldpc_sim.dir/src/ldpc_codes/nonbinary_codes.cpp.o.d"
   "/home/ypc/Projects/LDPC/src/main.cpp" "CMakeFiles/ldpc_sim.dir/src/main.cpp.o" "gcc" "CMakeFiles/ldpc_sim.dir/src/main.cpp.o.d"
-  "/home/ypc/Projects/LDPC/src/main_simulation.cpp" "CMakeFiles/ldpc_sim.dir/src/main_simulation.cpp.o" "gcc" "CMakeFiles/ldpc_sim.dir/src/main_simulation.cpp.o.d"
   "/home/ypc/Projects/LDPC/src/utils/matrix_utils.cpp" "CMakeFiles/ldpc_sim.dir/src/utils/matrix_utils.cpp.o" "gcc" "CMakeFiles/ldpc_sim.dir/src/utils/matrix_utils.cpp.o.d"
   )
 

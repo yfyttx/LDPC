@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = -DPROJECT_ROOT_DIR=\"/home/ypc/Projects/LDPC\"
 
-CXX_INCLUDES = -I/home/ypc/Projects/LDPC/include -I/usr/include/eigen3
+CXX_INCLUDES = -I/home/ypc/Projects/LDPC/include -isystem /usr/include/eigen3
 
 CXX_FLAGS = -std=gnu++17
 

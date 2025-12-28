@@ -23,13 +23,12 @@ class LDPC_Code; // defined in LDPC.h, but header is not needed so we use forwar
  */
 class BSC_Channel : public channel {
   private:
-    double channel_p;        ///< Bit flip probability for BSC
     double source_p;         ///< Input source // Not Used!
     double InterferenceProb; ///< Dirty paper, I guess this value is unused here
 
   public:
     // General functions ------------------------------------------
-
+    double channel_p;
     BSC_Channel() : channel_p(0), source_p(0.5), InterferenceProb(0.5) {
     }
     void SetChannel_p(double p_channel_p) {
